@@ -1,0 +1,48 @@
+{
+  "name": "Web Site",
+  "short_name": "Web",
+  "description": "Веб сайт",
+  "lang": "ru",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "minimal-ui",
+  "orientation": "any",
+  "theme_color": "#000",
+  "background_color": "#000",
+  "shortcuts": [
+    {
+      "name": "Главная",
+      "short_name": "Главная",
+      "description": "Перейти на главную",
+      "url": "/",
+      "icons": [
+        {
+          "src": "/favicon-192.png",
+          "type": "image/png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/favicon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg",
+      "purpose": "maskable"
+    }
+  ]
+}
